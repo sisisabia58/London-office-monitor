@@ -1,0 +1,8 @@
+.neon
+node_modules/
+.env
+.env.*
+!.env.example
+.agents/
+skills-lock.json
+/dist/

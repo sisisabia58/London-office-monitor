@@ -1,0 +1,1 @@
+{"private":true,"type":"module","scripts":{"build":"node build.mjs","migrate":"node --env-file-if-exists=.env --env-file-if-exists=.env.local migrate.mjs"},"dependencies":{"@neon/config":"^1.14.20","@neon/env":"^2.1.23","@neondatabase/serverless":"^1.2.2","exceljs":"^4.4.0"},"devDependencies":{"esbuild":"^0.28.2"}}
